@@ -1,0 +1,24 @@
+.body {
+    justify-items: center;
+    background-color: burlywood;
+    height: 100vh;
+    align-content: center;
+}
+.form-section {
+   display: flex;
+   flex-direction:column;
+   gap: 8px;
+}
+
+.container {
+	background-color: burlywood (241, 194, 123);
+	padding: 40px;
+	border-radius: 15px;
+	box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+	width: 300px;
+	text-align:left;
+}
+header {
+    justify-items: center;
+}
+

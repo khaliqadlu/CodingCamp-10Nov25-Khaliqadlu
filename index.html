@@ -5,10 +5,60 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>To do list Apps</title>
 
+    <link rel="stylesheet" href="css\style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
-<body>
+<body class="body">
+    	<div class="container">
+    <!-- header section -->
     <header>
-        <h1>Todo list Khaliq</h1>
+    <h1 class="text-2xl font-bold pb-5">To Do List</h1>
     </header>
+
+    <!-- main content goes here -->
+    <main>
+        <!-- form section-->
+        <section class="form-section">
+            <form>
+                <!-- Todo input -->
+                <input type="text" class="border rounded p-2" id="todo-input" placeholder="masukin list lu beb">
+
+                <!-- Date input -->
+                <input type="date" class="border rounded p-2" id="todo-date" placeholder="masukin tanggalnya beb">
+
+            </form>
+            <!-- Add Button -->
+                <button type="button" onclick="addTodo();" class="border rounded p-2 bg-green-500 text-white">Add ur list</button>
+        </section>
+
+        <!-- Action Section -->
+      <section class="flex pt-2 justify-between">
+             <!-- Filter Options -->
+              <button class="border rounded p-2 bg-blue-500 text-white" onclick="filtertodos()" >Filter</button>
+
+             <!-- Clear All Button -->
+             <button class="border rounded p-2 bg-red-500 text-white" onclick="cleartodos()">Hapus Aktivitas</button>
+      </section>
+      <section class="pt-2">
+        <header>
+            <h1 class="text-2xl font-semibold">List of to do</h1>
+        </header>
+
+        <ul class="pt-2" id="todo-list">
+            <li>No Todo Available</li>
+        </ul>
+
+      </section>
+
+    </main>
+
+    <!-- footer section -->
+    <footer class="pt-5">
+         <p>&copy;2030 khaliq jadi presiden</p>
+    </footer>
+
+    <script src="js\script.js"></script>
+    </div>
 </body>
 </html>
